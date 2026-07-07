@@ -1,0 +1,22 @@
+Job Title: Senior Data Engineer
+Department: Data Platform
+Location: Boston, MA (Hybrid)
+Reports To: Director of Engineering
+Posted: June 2026
+
+We are looking for a Senior Data Engineer to join our growing Data Platform team. You will design, build, and maintain scalable data pipelines that power our analytics and ML workflows.
+
+Responsibilities:
+- Design and implement ETL pipelines using Python, Spark, and Airflow
+- Maintain our data warehouse architecture (Snowflake/BigQuery)
+- Collaborate with data scientists to deploy ML models in production
+- Define and enforce data quality standards
+
+Requirements:
+- 5+ years of experience in data engineering
+- Strong proficiency in Python and SQL
+- Experience with cloud platforms (AWS, GCP, or Azure)
+
+Compensation: $140,000 - $175,000 annual salary
+Application Deadline: July 31, 2026
+Contact: recruiting@company.com
