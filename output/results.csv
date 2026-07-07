@@ -1,0 +1,6 @@
+filename,doc_type,summary,key_fields,action_required,confidence
+job_description_data_engineer.txt,error,"Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CcoMo2Ht3RyoothYCtwKy'}",,False,low
+offer_letter_morgan_chen.txt,error,"Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CcoMo2akAFvqx6r9CbQrh'}",,False,low
+onboarding_email_alex_johnson.txt,error,"Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CcoMo2uqkbS697C1nfPXi'}",,False,low
+performance_review_jamie_rivera.txt,error,"Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CcoMo3CCttqrMZDVNW2Ny'}",,False,low
+policy_faq_remote_work.txt,error,"Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CcoMo3W4Xupwj5Mr2oSyS'}",,False,low
